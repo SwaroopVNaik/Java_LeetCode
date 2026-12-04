@@ -5,17 +5,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 42 | 41 | 1 | 0 |
+| 43 | 41 | 2 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 0 days | 4 days | 25 |
+| 3 days | 4 days | 26 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-02 | 2 |
 | 2026-11-03 | 2 |
 | 2026-11-04 | 1 |
 | 2026-11-16 | 3 |
@@ -29,19 +28,20 @@
 | 2026-11-30 | 1 |
 | 2026-12-02 | 1 |
 | 2026-12-03 | 1 |
+| 2026-12-04 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 24 | 57% |
-| String | 13 | 31% |
-| Two Pointers | 13 | 31% |
+| Array | 25 | 58% |
+| Two Pointers | 14 | 33% |
+| String | 13 | 30% |
 | Simulation | 6 | 14% |
 | Math | 5 | 12% |
 | Sorting | 5 | 12% |
-| Linked List | 4 | 10% |
-| Stack | 4 | 10% |
+| Linked List | 4 | 9% |
+| Stack | 4 | 9% |
 | Binary Search | 3 | 7% |
 | Hash Table | 3 | 7% |
 
@@ -49,7 +49,7 @@
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 24 |
+| [Array](Topics/array/) | 25 |
 | [Binary Search](Topics/binary-search/) | 3 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
@@ -57,6 +57,7 @@
 | [Counting Sort](Topics/counting-sort/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 1 |
 | [Enumeration](Topics/enumeration/) | 1 |
+| [Greedy](Topics/greedy/) | 1 |
 | [Hash Table](Topics/hash-table/) | 3 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 4 |
@@ -72,6 +73,6 @@
 | [String](Topics/string/) | 13 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 13 |
+| [Two Pointers](Topics/two-pointers/) | 14 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
