@@ -5,8 +5,28 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-04T04:08:04.824Z",
+  "updatedAt": "2026-12-04T04:08:11.382Z",
   "problems": [
+    {
+      "frontendId": "258",
+      "title": "Add Digits",
+      "slug": "add-digits",
+      "problemName": "0258-add-digits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/add-digits/",
+      "folderPath": "0258-add-digits/",
+      "readmePath": "0258-add-digits/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0258-add-digits.java",
+          "path": "0258-add-digits/0258-add-digits.java",
+          "sha": "a8969b8a5f48f0476d77b335100652563a90d960",
+          "lastSyncedAt": "2026-12-04T04:08:11.382Z"
+        }
+      ]
+    },
     {
       "frontendId": "844",
       "title": "Backspace String Compare",
