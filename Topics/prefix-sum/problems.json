@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-04T04:10:44.553Z",
+  "updatedAt": "2026-12-04T04:15:15.607Z",
   "problems": [
     {
       "frontendId": "1480",
@@ -23,7 +23,7 @@
           "filename": "1480-running-sum-of-1d-array.java",
           "path": "1480-running-sum-of-1d-array/1480-running-sum-of-1d-array.java",
           "sha": "94df39f867f67e1e8fb1f5926602a375a8b916e7",
-          "lastSyncedAt": "2026-12-04T04:10:44.553Z"
+          "lastSyncedAt": "2026-12-04T04:15:15.607Z"
         }
       ]
     }
