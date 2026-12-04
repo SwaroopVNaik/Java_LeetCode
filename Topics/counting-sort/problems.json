@@ -5,7 +5,7 @@
     "name": "Counting Sort",
     "tagId": "61072"
   },
-  "updatedAt": "2026-12-04T04:10:53.219Z",
+  "updatedAt": "2026-12-04T04:15:20.594Z",
   "problems": [
     {
       "frontendId": "1365",
@@ -23,7 +23,7 @@
           "filename": "1365-how-many-numbers-are-smaller-than-the-current-number.java",
           "path": "1365-how-many-numbers-are-smaller-than-the-current-number/1365-how-many-numbers-are-smaller-than-the-current-number.java",
           "sha": "0ad29cea678dfcd96f2c24a13c282556877652ce",
-          "lastSyncedAt": "2026-12-04T04:10:53.219Z"
+          "lastSyncedAt": "2026-12-04T04:15:20.594Z"
         }
       ]
     }
