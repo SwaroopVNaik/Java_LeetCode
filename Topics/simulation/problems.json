@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-04T04:07:15.315Z",
+  "updatedAt": "2026-12-04T04:08:04.824Z",
   "problems": [
     {
       "frontendId": "844",
@@ -24,6 +24,26 @@
           "path": "0844-backspace-string-compare/0844-backspace-string-compare.java",
           "sha": "1b3db9e28aa02fe8d689ff93f6da04e8dd6020af",
           "lastSyncedAt": "2026-12-04T04:07:15.315Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1945",
+      "title": "Sum of Digits of String After Convert",
+      "slug": "sum-of-digits-of-string-after-convert",
+      "problemName": "1945-sum-of-digits-of-string-after-convert",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-digits-of-string-after-convert/",
+      "folderPath": "1945-sum-of-digits-of-string-after-convert/",
+      "readmePath": "1945-sum-of-digits-of-string-after-convert/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1945-sum-of-digits-of-string-after-convert.java",
+          "path": "1945-sum-of-digits-of-string-after-convert/1945-sum-of-digits-of-string-after-convert.java",
+          "sha": "3fb321043ade95a9783d28fc7bb2e72ae6f1b943",
+          "lastSyncedAt": "2026-12-04T04:08:04.824Z"
         }
       ]
     }
