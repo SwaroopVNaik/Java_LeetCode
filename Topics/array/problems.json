@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-04T04:10:19.763Z",
+  "updatedAt": "2026-12-04T04:10:36.820Z",
   "problems": [
     {
       "frontendId": "14",
@@ -224,6 +224,26 @@
           "path": "1572-matrix-diagonal-sum/1572-matrix-diagonal-sum.java",
           "sha": "4a08485df62a1c164f0554faa36fd481872f738f",
           "lastSyncedAt": "2026-12-04T04:09:05.620Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1920",
+      "title": "Build Array from Permutation",
+      "slug": "build-array-from-permutation",
+      "problemName": "1920-build-array-from-permutation",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/build-array-from-permutation/",
+      "folderPath": "1920-build-array-from-permutation/",
+      "readmePath": "1920-build-array-from-permutation/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1920-build-array-from-permutation.java",
+          "path": "1920-build-array-from-permutation/1920-build-array-from-permutation.java",
+          "sha": "f794c554a47419e6667b98414f96b1a8358b4691",
+          "lastSyncedAt": "2026-12-04T04:10:36.820Z"
         }
       ]
     },
