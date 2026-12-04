@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-04T04:13:08.025Z",
+  "updatedAt": "2026-12-04T04:13:19.536Z",
   "problems": [
     {
       "frontendId": "26",
@@ -223,7 +223,7 @@
           "filename": "0844-backspace-string-compare.java",
           "path": "0844-backspace-string-compare/0844-backspace-string-compare.java",
           "sha": "1b3db9e28aa02fe8d689ff93f6da04e8dd6020af",
-          "lastSyncedAt": "2026-12-04T04:07:15.315Z"
+          "lastSyncedAt": "2026-12-04T04:13:19.536Z"
         }
       ]
     },
