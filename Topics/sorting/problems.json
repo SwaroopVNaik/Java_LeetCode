@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-04T04:07:46.014Z",
+  "updatedAt": "2026-12-04T04:08:47.293Z",
   "problems": [
     {
       "frontendId": "242",
@@ -24,6 +24,26 @@
           "path": "0242-valid-anagram/0242-valid-anagram.java",
           "sha": "0a49975bd1089145db0e947e484a33e1341afbb4",
           "lastSyncedAt": "2026-12-04T04:07:46.014Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "414",
+      "title": "Third Maximum Number",
+      "slug": "third-maximum-number",
+      "problemName": "0414-third-maximum-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/third-maximum-number/",
+      "folderPath": "0414-third-maximum-number/",
+      "readmePath": "0414-third-maximum-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0414-third-maximum-number.java",
+          "path": "0414-third-maximum-number/0414-third-maximum-number.java",
+          "sha": "c7168a351cef5c3be80b091edf0812e0cd95e81b",
+          "lastSyncedAt": "2026-12-04T04:08:47.293Z"
         }
       ]
     }
