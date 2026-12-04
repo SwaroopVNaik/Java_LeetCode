@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-04T04:11:10.644Z",
+  "updatedAt": "2026-12-04T04:11:58.553Z",
   "problems": [
     {
       "frontendId": "66",
@@ -84,6 +84,26 @@
           "path": "1295-find-numbers-with-even-number-of-digits/1295-find-numbers-with-even-number-of-digits.java",
           "sha": "65c92167fc2cbd81de5c77ad7204b5ac0f9e23d9",
           "lastSyncedAt": "2026-12-04T04:11:10.644Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2235",
+      "title": "Add Two Integers",
+      "slug": "add-two-integers",
+      "problemName": "2235-add-two-integers",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/add-two-integers/",
+      "folderPath": "2235-add-two-integers/",
+      "readmePath": "2235-add-two-integers/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2235-add-two-integers.java",
+          "path": "2235-add-two-integers/2235-add-two-integers.java",
+          "sha": "ad340a7d397643f8926127daab123758adf2d71e",
+          "lastSyncedAt": "2026-12-04T04:11:58.553Z"
         }
       ]
     }
