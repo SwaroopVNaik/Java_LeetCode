@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-04T04:08:54.975Z",
+  "updatedAt": "2026-12-04T04:10:36.820Z",
   "problems": [
     {
       "frontendId": "258",
@@ -64,6 +64,26 @@
           "path": "0867-transpose-matrix/0867-transpose-matrix.java",
           "sha": "155fd48e53603ac13ef712820980957d074414fc",
           "lastSyncedAt": "2026-12-04T04:08:54.975Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1920",
+      "title": "Build Array from Permutation",
+      "slug": "build-array-from-permutation",
+      "problemName": "1920-build-array-from-permutation",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/build-array-from-permutation/",
+      "folderPath": "1920-build-array-from-permutation/",
+      "readmePath": "1920-build-array-from-permutation/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1920-build-array-from-permutation.java",
+          "path": "1920-build-array-from-permutation/1920-build-array-from-permutation.java",
+          "sha": "f794c554a47419e6667b98414f96b1a8358b4691",
+          "lastSyncedAt": "2026-12-04T04:10:36.820Z"
         }
       ]
     },
