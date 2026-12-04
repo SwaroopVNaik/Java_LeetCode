@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-04T04:07:57.915Z",
+  "updatedAt": "2026-12-04T04:08:04.824Z",
   "problems": [
     {
       "frontendId": "14",
@@ -124,6 +124,26 @@
           "path": "1047-remove-all-adjacent-duplicates-in-string/1047-remove-all-adjacent-duplicates-in-string.java",
           "sha": "254d29dfe7a68e2cdd9e6159d86e13a11250b98e",
           "lastSyncedAt": "2026-12-04T04:07:28.827Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1945",
+      "title": "Sum of Digits of String After Convert",
+      "slug": "sum-of-digits-of-string-after-convert",
+      "problemName": "1945-sum-of-digits-of-string-after-convert",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-digits-of-string-after-convert/",
+      "folderPath": "1945-sum-of-digits-of-string-after-convert/",
+      "readmePath": "1945-sum-of-digits-of-string-after-convert/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1945-sum-of-digits-of-string-after-convert.java",
+          "path": "1945-sum-of-digits-of-string-after-convert/1945-sum-of-digits-of-string-after-convert.java",
+          "sha": "3fb321043ade95a9783d28fc7bb2e72ae6f1b943",
+          "lastSyncedAt": "2026-12-04T04:08:04.824Z"
         }
       ]
     },
