@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-04T04:09:11.823Z",
+  "updatedAt": "2026-12-04T04:10:53.219Z",
   "problems": [
     {
       "frontendId": "88",
@@ -64,6 +64,26 @@
           "path": "0414-third-maximum-number/0414-third-maximum-number.java",
           "sha": "c7168a351cef5c3be80b091edf0812e0cd95e81b",
           "lastSyncedAt": "2026-12-04T04:08:47.293Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1365",
+      "title": "How Many Numbers Are Smaller Than the Current Number",
+      "slug": "how-many-numbers-are-smaller-than-the-current-number",
+      "problemName": "1365-how-many-numbers-are-smaller-than-the-current-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/",
+      "folderPath": "1365-how-many-numbers-are-smaller-than-the-current-number/",
+      "readmePath": "1365-how-many-numbers-are-smaller-than-the-current-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1365-how-many-numbers-are-smaller-than-the-current-number.java",
+          "path": "1365-how-many-numbers-are-smaller-than-the-current-number/1365-how-many-numbers-are-smaller-than-the-current-number.java",
+          "sha": "0ad29cea678dfcd96f2c24a13c282556877652ce",
+          "lastSyncedAt": "2026-12-04T04:10:53.219Z"
         }
       ]
     }
