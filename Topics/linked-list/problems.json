@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-04T04:10:02.858Z",
+  "updatedAt": "2026-12-04T04:14:41.138Z",
   "problems": [
     {
       "frontendId": "21",
@@ -83,7 +83,7 @@
           "filename": "0876-middle-of-the-linked-list.java",
           "path": "0876-middle-of-the-linked-list/0876-middle-of-the-linked-list.java",
           "sha": "7acbf74f27fbf30e0658248100292f86d0534201",
-          "lastSyncedAt": "2026-12-04T04:09:42.001Z"
+          "lastSyncedAt": "2026-12-04T04:14:41.138Z"
         }
       ]
     }
