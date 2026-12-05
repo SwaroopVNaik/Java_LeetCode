@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-05T06:16:28.814Z",
+  "updatedAt": "2026-12-05T16:53:12.882Z",
   "problems": [
     {
       "frontendId": "1",
@@ -64,6 +64,26 @@
           "path": "0014-longest-common-prefix/0014-longest-common-prefix.java",
           "sha": "b0e8439ac6320fb259eaee158b544df730734340",
           "lastSyncedAt": "2026-12-04T04:13:02.369Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "15",
+      "title": "3Sum",
+      "slug": "3sum",
+      "problemName": "0015-3sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/3sum/",
+      "folderPath": "0015-3sum/",
+      "readmePath": "0015-3sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0015-3sum.java",
+          "path": "0015-3sum/0015-3sum.java",
+          "sha": "bcbb9dd474fb25e13bfbe38b2b3abdf34240829f",
+          "lastSyncedAt": "2026-12-05T16:53:12.882Z"
         }
       ]
     },
