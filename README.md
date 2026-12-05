@@ -5,7 +5,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 44 | 41 | 3 | 0 |
+| 45 | 41 | 4 | 0 |
 
 ## Activity
 
@@ -28,17 +28,17 @@
 | 2026-12-02 | 1 |
 | 2026-12-03 | 1 |
 | 2026-12-04 | 1 |
-| 2026-12-05 | 1 |
+| 2026-12-05 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 26 | 59% |
-| Two Pointers | 15 | 34% |
-| String | 13 | 30% |
-| Simulation | 6 | 14% |
-| Sorting | 6 | 14% |
+| Array | 27 | 60% |
+| Two Pointers | 16 | 36% |
+| String | 13 | 29% |
+| Sorting | 7 | 16% |
+| Simulation | 6 | 13% |
 | Math | 5 | 11% |
 | Linked List | 4 | 9% |
 | Stack | 4 | 9% |
@@ -49,11 +49,12 @@
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 26 |
+| [Array](Topics/array/) | 27 |
 | [Binary Search](Topics/binary-search/) | 3 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
+| [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Counting Sort](Topics/counting-sort/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 1 |
 | [Enumeration](Topics/enumeration/) | 1 |
@@ -66,13 +67,14 @@
 | [Memoization](Topics/memoization/) | 1 |
 | [Number Theory](Topics/number-theory/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 1 |
+| [Quicksort](Topics/quicksort/) | 1 |
 | [Recursion](Topics/recursion/) | 2 |
 | [Simulation](Topics/simulation/) | 6 |
-| [Sorting](Topics/sorting/) | 6 |
+| [Sorting](Topics/sorting/) | 7 |
 | [Stack](Topics/stack/) | 4 |
 | [String](Topics/string/) | 13 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 15 |
+| [Two Pointers](Topics/two-pointers/) | 16 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
