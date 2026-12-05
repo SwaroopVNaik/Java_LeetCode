@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-05T17:24:05.869Z",
+  "updatedAt": "2026-12-05T19:39:58.154Z",
   "problems": [
     {
       "frontendId": "15",
@@ -24,6 +24,26 @@
           "path": "0015-3sum/0015-3sum.java",
           "sha": "bcbb9dd474fb25e13bfbe38b2b3abdf34240829f",
           "lastSyncedAt": "2026-12-05T16:53:12.882Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "16",
+      "title": "3Sum Closest",
+      "slug": "3sum-closest",
+      "problemName": "0016-3sum-closest",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/3sum-closest/",
+      "folderPath": "0016-3sum-closest/",
+      "readmePath": "0016-3sum-closest/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0016-3sum-closest.java",
+          "path": "0016-3sum-closest/0016-3sum-closest.java",
+          "sha": "010a2f9623c71ae3d1787896c3a6c9904c48234f",
+          "lastSyncedAt": "2026-12-05T19:39:58.154Z"
         }
       ]
     },
