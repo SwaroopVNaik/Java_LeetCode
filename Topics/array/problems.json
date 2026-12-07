@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-07T16:26:22.263Z",
+  "updatedAt": "2026-12-07T18:01:23.881Z",
   "problems": [
     {
       "frontendId": "1",
@@ -324,6 +324,26 @@
           "path": "0485-max-consecutive-ones/0485-max-consecutive-ones.java",
           "sha": "95c66bb6014c571d39f58d0a74a7ac45dca12a92",
           "lastSyncedAt": "2026-12-04T04:15:28.545Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "566",
+      "title": "Reshape the Matrix",
+      "slug": "reshape-the-matrix",
+      "problemName": "0566-reshape-the-matrix",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reshape-the-matrix/",
+      "folderPath": "0566-reshape-the-matrix/",
+      "readmePath": "0566-reshape-the-matrix/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0566-reshape-the-matrix.java",
+          "path": "0566-reshape-the-matrix/0566-reshape-the-matrix.java",
+          "sha": "fb745bac081c8bb7c8ccadc582fcce061abd2a98",
+          "lastSyncedAt": "2026-12-07T18:01:23.881Z"
         }
       ]
     },
