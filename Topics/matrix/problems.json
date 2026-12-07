@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-07T18:01:23.881Z",
+  "updatedAt": "2026-12-07T18:24:13.657Z",
   "problems": [
     {
       "frontendId": "566",
@@ -44,6 +44,26 @@
           "path": "0867-transpose-matrix/0867-transpose-matrix.java",
           "sha": "155fd48e53603ac13ef712820980957d074414fc",
           "lastSyncedAt": "2026-12-04T04:14:15.470Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1351",
+      "title": "Count Negative Numbers in a Sorted Matrix",
+      "slug": "count-negative-numbers-in-a-sorted-matrix",
+      "problemName": "1351-count-negative-numbers-in-a-sorted-matrix",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-negative-numbers-in-a-sorted-matrix/",
+      "folderPath": "1351-count-negative-numbers-in-a-sorted-matrix/",
+      "readmePath": "1351-count-negative-numbers-in-a-sorted-matrix/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1351-count-negative-numbers-in-a-sorted-matrix.java",
+          "path": "1351-count-negative-numbers-in-a-sorted-matrix/1351-count-negative-numbers-in-a-sorted-matrix.java",
+          "sha": "61da4d6bf1bad6256951909574f2f80fbb42e932",
+          "lastSyncedAt": "2026-12-07T18:24:13.657Z"
         }
       ]
     },
