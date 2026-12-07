@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-04T04:15:53.809Z",
+  "updatedAt": "2026-12-07T18:01:23.881Z",
   "problems": [
     {
       "frontendId": "258",
@@ -24,6 +24,26 @@
           "path": "0258-add-digits/0258-add-digits.java",
           "sha": "a8969b8a5f48f0476d77b335100652563a90d960",
           "lastSyncedAt": "2026-12-04T04:13:49.650Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "566",
+      "title": "Reshape the Matrix",
+      "slug": "reshape-the-matrix",
+      "problemName": "0566-reshape-the-matrix",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reshape-the-matrix/",
+      "folderPath": "0566-reshape-the-matrix/",
+      "readmePath": "0566-reshape-the-matrix/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0566-reshape-the-matrix.java",
+          "path": "0566-reshape-the-matrix/0566-reshape-the-matrix.java",
+          "sha": "fb745bac081c8bb7c8ccadc582fcce061abd2a98",
+          "lastSyncedAt": "2026-12-07T18:01:23.881Z"
         }
       ]
     },
