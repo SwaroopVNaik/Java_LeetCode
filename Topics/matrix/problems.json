@@ -5,8 +5,28 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-07T16:26:22.263Z",
+  "updatedAt": "2026-12-07T18:01:23.881Z",
   "problems": [
+    {
+      "frontendId": "566",
+      "title": "Reshape the Matrix",
+      "slug": "reshape-the-matrix",
+      "problemName": "0566-reshape-the-matrix",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reshape-the-matrix/",
+      "folderPath": "0566-reshape-the-matrix/",
+      "readmePath": "0566-reshape-the-matrix/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0566-reshape-the-matrix.java",
+          "path": "0566-reshape-the-matrix/0566-reshape-the-matrix.java",
+          "sha": "fb745bac081c8bb7c8ccadc582fcce061abd2a98",
+          "lastSyncedAt": "2026-12-07T18:01:23.881Z"
+        }
+      ]
+    },
     {
       "frontendId": "867",
       "title": "Transpose Matrix",
