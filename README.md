@@ -5,7 +5,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 47 | 42 | 5 | 0 |
+| 48 | 43 | 5 | 0 |
 
 ## Activity
 
@@ -28,28 +28,28 @@
 | 2026-12-04 | 1 |
 | 2026-12-05 | 2 |
 | 2026-12-06 | 1 |
-| 2026-12-07 | 1 |
+| 2026-12-07 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 29 | 62% |
-| Two Pointers | 17 | 36% |
-| String | 13 | 28% |
+| Array | 30 | 63% |
+| Two Pointers | 17 | 35% |
+| String | 13 | 27% |
 | Sorting | 8 | 17% |
-| Simulation | 6 | 13% |
-| Math | 5 | 11% |
-| Linked List | 4 | 9% |
-| Stack | 4 | 9% |
+| Simulation | 7 | 15% |
+| Math | 5 | 10% |
+| Linked List | 4 | 8% |
+| Matrix | 4 | 8% |
+| Stack | 4 | 8% |
 | Binary Search | 3 | 6% |
-| Hash Table | 3 | 6% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 29 |
+| [Array](Topics/array/) | 30 |
 | [Binary Search](Topics/binary-search/) | 3 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
@@ -63,13 +63,13 @@
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 4 |
 | [Math](Topics/math/) | 5 |
-| [Matrix](Topics/matrix/) | 3 |
+| [Matrix](Topics/matrix/) | 4 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Number Theory](Topics/number-theory/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 1 |
 | [Quicksort](Topics/quicksort/) | 1 |
 | [Recursion](Topics/recursion/) | 2 |
-| [Simulation](Topics/simulation/) | 6 |
+| [Simulation](Topics/simulation/) | 7 |
 | [Sorting](Topics/sorting/) | 8 |
 | [Stack](Topics/stack/) | 4 |
 | [String](Topics/string/) | 13 |
