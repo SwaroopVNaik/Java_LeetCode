@@ -5,17 +5,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 48 | 43 | 5 | 0 |
+| 49 | 43 | 6 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 6 days | 6 days | 29 |
+| 7 days | 7 days | 30 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-17 | 1 |
 | 2026-11-19 | 1 |
 | 2026-11-22 | 3 |
 | 2026-11-25 | 1 |
@@ -29,28 +28,29 @@
 | 2026-12-05 | 2 |
 | 2026-12-06 | 1 |
 | 2026-12-07 | 2 |
+| 2026-12-08 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 30 | 63% |
+| Array | 31 | 63% |
 | Two Pointers | 17 | 35% |
 | String | 13 | 27% |
-| Sorting | 8 | 17% |
-| Simulation | 7 | 15% |
+| Sorting | 8 | 16% |
+| Simulation | 7 | 14% |
 | Math | 5 | 10% |
+| Matrix | 5 | 10% |
+| Hash Table | 4 | 8% |
 | Linked List | 4 | 8% |
-| Matrix | 4 | 8% |
 | Stack | 4 | 8% |
-| Binary Search | 3 | 6% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 30 |
-| [Binary Search](Topics/binary-search/) | 3 |
+| [Array](Topics/array/) | 32 |
+| [Binary Search](Topics/binary-search/) | 4 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
@@ -59,11 +59,11 @@
 | [Dynamic Programming](Topics/dynamic-programming/) | 1 |
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Greedy](Topics/greedy/) | 1 |
-| [Hash Table](Topics/hash-table/) | 3 |
+| [Hash Table](Topics/hash-table/) | 4 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 4 |
 | [Math](Topics/math/) | 5 |
-| [Matrix](Topics/matrix/) | 4 |
+| [Matrix](Topics/matrix/) | 6 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Number Theory](Topics/number-theory/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 1 |
