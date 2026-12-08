@@ -5,8 +5,28 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-07T18:24:13.657Z",
+  "updatedAt": "2026-12-08T15:29:29.949Z",
   "problems": [
+    {
+      "frontendId": "73",
+      "title": "Set Matrix Zeroes",
+      "slug": "set-matrix-zeroes",
+      "problemName": "0073-set-matrix-zeroes",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/set-matrix-zeroes/",
+      "folderPath": "0073-set-matrix-zeroes/",
+      "readmePath": "0073-set-matrix-zeroes/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0073-set-matrix-zeroes.java",
+          "path": "0073-set-matrix-zeroes/0073-set-matrix-zeroes.java",
+          "sha": "130b52f4f2bbaae966f2da9088f542ca087576ea",
+          "lastSyncedAt": "2026-12-08T15:29:29.949Z"
+        }
+      ]
+    },
     {
       "frontendId": "566",
       "title": "Reshape the Matrix",
