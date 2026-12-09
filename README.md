@@ -5,17 +5,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 49 | 43 | 6 | 0 |
+| 50 | 44 | 6 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 7 days | 7 days | 30 |
+| 8 days | 8 days | 31 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-19 | 1 |
 | 2026-11-22 | 3 |
 | 2026-11-25 | 1 |
 | 2026-11-26 | 2 |
@@ -29,29 +28,30 @@
 | 2026-12-06 | 1 |
 | 2026-12-07 | 2 |
 | 2026-12-08 | 1 |
+| 2026-12-09 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 31 | 63% |
-| Two Pointers | 17 | 35% |
-| String | 13 | 27% |
-| Sorting | 8 | 16% |
+| Array | 32 | 64% |
+| Two Pointers | 17 | 34% |
+| String | 13 | 26% |
+| Sorting | 9 | 18% |
 | Simulation | 7 | 14% |
-| Math | 5 | 10% |
+| Math | 6 | 12% |
+| Hash Table | 5 | 10% |
 | Matrix | 5 | 10% |
-| Hash Table | 4 | 8% |
+| Binary Search | 4 | 8% |
 | Linked List | 4 | 8% |
-| Stack | 4 | 8% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 32 |
-| [Binary Search](Topics/binary-search/) | 4 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 1 |
+| [Array](Topics/array/) | 33 |
+| [Binary Search](Topics/binary-search/) | 5 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 2 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
@@ -59,10 +59,10 @@
 | [Dynamic Programming](Topics/dynamic-programming/) | 1 |
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Greedy](Topics/greedy/) | 1 |
-| [Hash Table](Topics/hash-table/) | 4 |
+| [Hash Table](Topics/hash-table/) | 5 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 4 |
-| [Math](Topics/math/) | 5 |
+| [Math](Topics/math/) | 6 |
 | [Matrix](Topics/matrix/) | 6 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Number Theory](Topics/number-theory/) | 1 |
@@ -70,7 +70,7 @@
 | [Quicksort](Topics/quicksort/) | 1 |
 | [Recursion](Topics/recursion/) | 2 |
 | [Simulation](Topics/simulation/) | 7 |
-| [Sorting](Topics/sorting/) | 8 |
+| [Sorting](Topics/sorting/) | 9 |
 | [Stack](Topics/stack/) | 4 |
 | [String](Topics/string/) | 13 |
 | [String Matching](Topics/string-matching/) | 1 |
