@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-09T04:03:56.550Z",
+  "updatedAt": "2026-12-09T04:10:21.800Z",
   "problems": [
     {
       "frontendId": "15",
@@ -103,7 +103,7 @@
           "filename": "0242-valid-anagram.java",
           "path": "0242-valid-anagram/0242-valid-anagram.java",
           "sha": "0a49975bd1089145db0e947e484a33e1341afbb4",
-          "lastSyncedAt": "2026-12-04T04:13:37.316Z"
+          "lastSyncedAt": "2026-12-09T04:10:21.800Z"
         }
       ]
     },
