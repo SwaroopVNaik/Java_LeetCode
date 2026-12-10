@@ -5,17 +5,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 51 | 45 | 6 | 0 |
+| 52 | 46 | 6 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 9 days | 9 days | 32 |
+| 10 days | 10 days | 33 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-25 | 1 |
 | 2026-11-26 | 2 |
 | 2026-11-27 | 1 |
 | 2026-11-28 | 1 |
@@ -29,28 +28,29 @@
 | 2026-12-08 | 1 |
 | 2026-12-09 | 1 |
 | 2026-12-10 | 1 |
+| 2026-12-11 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 33 | 65% |
-| Two Pointers | 17 | 33% |
+| Array | 34 | 65% |
+| Two Pointers | 18 | 35% |
 | String | 13 | 25% |
-| Sorting | 10 | 20% |
-| Simulation | 7 | 14% |
-| Hash Table | 6 | 12% |
+| Sorting | 11 | 21% |
+| Hash Table | 7 | 13% |
+| Simulation | 7 | 13% |
 | Math | 6 | 12% |
+| Binary Search | 5 | 10% |
 | Matrix | 5 | 10% |
-| Binary Search | 4 | 8% |
 | Linked List | 4 | 8% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 34 |
-| [Binary Search](Topics/binary-search/) | 5 |
+| [Array](Topics/array/) | 35 |
+| [Binary Search](Topics/binary-search/) | 6 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 2 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
@@ -59,7 +59,7 @@
 | [Dynamic Programming](Topics/dynamic-programming/) | 1 |
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Greedy](Topics/greedy/) | 1 |
-| [Hash Table](Topics/hash-table/) | 6 |
+| [Hash Table](Topics/hash-table/) | 7 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 4 |
 | [Math](Topics/math/) | 6 |
@@ -70,11 +70,11 @@
 | [Quicksort](Topics/quicksort/) | 1 |
 | [Recursion](Topics/recursion/) | 2 |
 | [Simulation](Topics/simulation/) | 7 |
-| [Sorting](Topics/sorting/) | 10 |
+| [Sorting](Topics/sorting/) | 11 |
 | [Stack](Topics/stack/) | 4 |
 | [String](Topics/string/) | 13 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 17 |
+| [Two Pointers](Topics/two-pointers/) | 18 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
