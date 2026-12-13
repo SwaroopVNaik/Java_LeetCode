@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-09T04:10:21.800Z",
+  "updatedAt": "2026-12-13T07:56:08.102Z",
   "problems": [
     {
       "frontendId": "14",
@@ -164,6 +164,26 @@
           "path": "0557-reverse-words-in-a-string-iii/0557-reverse-words-in-a-string-iii.java",
           "sha": "5c800690151f4985d84b8c388b220634aa48b504",
           "lastSyncedAt": "2026-12-04T04:14:05.561Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "771",
+      "title": "Jewels and Stones",
+      "slug": "jewels-and-stones",
+      "problemName": "0771-jewels-and-stones",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/jewels-and-stones/",
+      "folderPath": "0771-jewels-and-stones/",
+      "readmePath": "0771-jewels-and-stones/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0771-jewels-and-stones.java",
+          "path": "0771-jewels-and-stones/0771-jewels-and-stones.java",
+          "sha": "c9e86470e0eebe5bb6d5ef5559996ec36501df2a",
+          "lastSyncedAt": "2026-12-13T07:56:08.102Z"
         }
       ]
     },
