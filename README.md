@@ -5,7 +5,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 53 | 47 | 6 | 0 |
+| 54 | 48 | 6 | 0 |
 
 ## Activity
 
@@ -28,22 +28,22 @@
 | 2026-12-09 | 1 |
 | 2026-12-10 | 1 |
 | 2026-12-11 | 1 |
-| 2026-12-13 | 1 |
+| 2026-12-13 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 34 | 64% |
-| Two Pointers | 18 | 34% |
+| Array | 34 | 63% |
+| Two Pointers | 19 | 35% |
 | String | 14 | 26% |
-| Sorting | 11 | 21% |
-| Hash Table | 8 | 15% |
+| Sorting | 11 | 20% |
+| Hash Table | 9 | 17% |
+| Math | 7 | 13% |
 | Simulation | 7 | 13% |
-| Math | 6 | 11% |
 | Binary Search | 5 | 9% |
 | Matrix | 5 | 9% |
-| Linked List | 4 | 8% |
+| Linked List | 4 | 7% |
 
 ## Topics
 
@@ -58,11 +58,12 @@
 | [Counting Sort](Topics/counting-sort/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 1 |
 | [Enumeration](Topics/enumeration/) | 1 |
+| [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
 | [Greedy](Topics/greedy/) | 1 |
-| [Hash Table](Topics/hash-table/) | 8 |
+| [Hash Table](Topics/hash-table/) | 9 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 4 |
-| [Math](Topics/math/) | 6 |
+| [Math](Topics/math/) | 7 |
 | [Matrix](Topics/matrix/) | 6 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Number Theory](Topics/number-theory/) | 1 |
@@ -75,6 +76,6 @@
 | [String](Topics/string/) | 14 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 18 |
+| [Two Pointers](Topics/two-pointers/) | 19 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
