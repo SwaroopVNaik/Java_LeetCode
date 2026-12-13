@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-10T18:36:37.075Z",
+  "updatedAt": "2026-12-13T07:56:08.102Z",
   "problems": [
     {
       "frontendId": "1",
@@ -124,6 +124,26 @@
           "path": "0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.java",
           "sha": "6e3f856bd85b9e6908f9739dd8b0b277e5fed0bb",
           "lastSyncedAt": "2026-12-10T18:36:37.075Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "771",
+      "title": "Jewels and Stones",
+      "slug": "jewels-and-stones",
+      "problemName": "0771-jewels-and-stones",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/jewels-and-stones/",
+      "folderPath": "0771-jewels-and-stones/",
+      "readmePath": "0771-jewels-and-stones/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0771-jewels-and-stones.java",
+          "path": "0771-jewels-and-stones/0771-jewels-and-stones.java",
+          "sha": "c9e86470e0eebe5bb6d5ef5559996ec36501df2a",
+          "lastSyncedAt": "2026-12-13T07:56:08.102Z"
         }
       ]
     },
