@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-13T11:40:45.463Z",
+  "updatedAt": "2026-12-13T11:40:51.405Z",
   "problems": [
     {
       "frontendId": "1",
@@ -303,7 +303,7 @@
           "filename": "0217-contains-duplicate.java",
           "path": "0217-contains-duplicate/0217-contains-duplicate.java",
           "sha": "924f9195ed75bc9d4275db4f051f6b39de75737d",
-          "lastSyncedAt": "2026-12-10T15:32:10.370Z"
+          "lastSyncedAt": "2026-12-13T11:40:51.405Z"
         }
       ]
     },
