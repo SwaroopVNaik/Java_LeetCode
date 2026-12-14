@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-13T11:40:51.405Z",
+  "updatedAt": "2026-12-14T11:33:38.313Z",
   "problems": [
     {
       "frontendId": "1",
@@ -184,6 +184,26 @@
           "path": "1365-how-many-numbers-are-smaller-than-the-current-number/1365-how-many-numbers-are-smaller-than-the-current-number.java",
           "sha": "0ad29cea678dfcd96f2c24a13c282556877652ce",
           "lastSyncedAt": "2026-12-04T04:15:20.594Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2215",
+      "title": "Find the Difference of Two Arrays",
+      "slug": "find-the-difference-of-two-arrays",
+      "problemName": "2215-find-the-difference-of-two-arrays",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-difference-of-two-arrays/",
+      "folderPath": "2215-find-the-difference-of-two-arrays/",
+      "readmePath": "2215-find-the-difference-of-two-arrays/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2215-find-the-difference-of-two-arrays.java",
+          "path": "2215-find-the-difference-of-two-arrays/2215-find-the-difference-of-two-arrays.java",
+          "sha": "30d2256e27966762ad7a322b4c1a2678071bd0d0",
+          "lastSyncedAt": "2026-12-14T11:33:38.313Z"
         }
       ]
     }
