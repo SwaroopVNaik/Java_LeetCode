@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-26T09:54:43.844Z",
+  "updatedAt": "2026-12-26T18:46:42.229Z",
   "problems": [
     {
       "frontendId": "1",
@@ -464,6 +464,26 @@
           "path": "0704-binary-search/0704-binary-search.java",
           "sha": "7cde70375b27cab41775f615df7e06f61103aab5",
           "lastSyncedAt": "2026-12-04T04:15:40.144Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "705",
+      "title": "Design HashSet",
+      "slug": "design-hashset",
+      "problemName": "0705-design-hashset",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/design-hashset/",
+      "folderPath": "0705-design-hashset/",
+      "readmePath": "0705-design-hashset/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0705-design-hashset.java",
+          "path": "0705-design-hashset/0705-design-hashset.java",
+          "sha": "67d540e3575aed46817f5adbaad68d6b23ec3d11",
+          "lastSyncedAt": "2026-12-26T18:46:42.229Z"
         }
       ]
     },
