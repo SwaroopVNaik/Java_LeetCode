@@ -78,9 +78,9 @@
 | [Simulation](Topics/simulation/) | 7 |
 | [Sorting](Topics/sorting/) | 12 |
 | [Stack](Topics/stack/) | 4 |
-| [String](Topics/string/) | 14 |
+| [String](Topics/string/) | 15 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 19 |
+| [Two Pointers](Topics/two-pointers/) | 20 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
