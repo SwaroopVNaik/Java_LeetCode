@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-28T11:33:49.964Z",
+  "updatedAt": "2026-12-28T11:34:12.698Z",
   "problems": [
     {
       "frontendId": "14",
@@ -224,6 +224,26 @@
           "path": "1047-remove-all-adjacent-duplicates-in-string/1047-remove-all-adjacent-duplicates-in-string.java",
           "sha": "254d29dfe7a68e2cdd9e6159d86e13a11250b98e",
           "lastSyncedAt": "2026-12-04T04:13:26.638Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1768",
+      "title": "Merge Strings Alternately",
+      "slug": "merge-strings-alternately",
+      "problemName": "1768-merge-strings-alternately",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-strings-alternately/",
+      "folderPath": "1768-merge-strings-alternately/",
+      "readmePath": "1768-merge-strings-alternately/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1768-merge-strings-alternately.java",
+          "path": "1768-merge-strings-alternately/1768-merge-strings-alternately.java",
+          "sha": "36b2537d528a0f7c04f9b1fb2e0b125b3bccb7e6",
+          "lastSyncedAt": "2026-12-28T11:34:12.698Z"
         }
       ]
     },
