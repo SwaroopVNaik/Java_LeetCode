@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-28T11:41:34.556Z",
+  "updatedAt": "2026-12-29T17:40:37.529Z",
   "problems": [
     {
       "frontendId": "11",
@@ -324,6 +324,26 @@
           "path": "0557-reverse-words-in-a-string-iii/0557-reverse-words-in-a-string-iii.java",
           "sha": "5c800690151f4985d84b8c388b220634aa48b504",
           "lastSyncedAt": "2026-12-04T04:14:05.561Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "680",
+      "title": "Valid Palindrome II",
+      "slug": "valid-palindrome-ii",
+      "problemName": "0680-valid-palindrome-ii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-palindrome-ii/",
+      "folderPath": "0680-valid-palindrome-ii/",
+      "readmePath": "0680-valid-palindrome-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0680-valid-palindrome-ii.java",
+          "path": "0680-valid-palindrome-ii/0680-valid-palindrome-ii.java",
+          "sha": "483829e79580bd36848ec19bbb9515dbb93f958a",
+          "lastSyncedAt": "2026-12-29T17:40:37.529Z"
         }
       ]
     },
