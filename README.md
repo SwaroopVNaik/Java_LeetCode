@@ -5,17 +5,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 58 | 52 | 6 | 0 |
+| 59 | 53 | 6 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 3 days | 10 days | 38 |
+| 4 days | 10 days | 39 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-03 | 1 |
 | 2026-12-04 | 1 |
 | 2026-12-05 | 2 |
 | 2026-12-06 | 1 |
@@ -29,21 +28,22 @@
 | 2026-12-26 | 1 |
 | 2026-12-27 | 1 |
 | 2026-12-28 | 1 |
+| 2026-12-29 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 37 | 64% |
-| Two Pointers | 20 | 34% |
-| String | 15 | 26% |
-| Hash Table | 12 | 21% |
-| Sorting | 12 | 21% |
+| Array | 37 | 63% |
+| Two Pointers | 21 | 36% |
+| String | 16 | 27% |
+| Hash Table | 12 | 20% |
+| Sorting | 12 | 20% |
 | Math | 7 | 12% |
 | Simulation | 7 | 12% |
-| Binary Search | 5 | 9% |
-| Linked List | 5 | 9% |
-| Matrix | 5 | 9% |
+| Binary Search | 5 | 8% |
+| Linked List | 5 | 8% |
+| Matrix | 5 | 8% |
 
 ## Topics
 
@@ -63,7 +63,7 @@
 | [Dynamic Programming](Topics/dynamic-programming/) | 1 |
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
-| [Greedy](Topics/greedy/) | 1 |
+| [Greedy](Topics/greedy/) | 2 |
 | [Hash Function](Topics/hash-function/) | 1 |
 | [Hash Table](Topics/hash-table/) | 12 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
@@ -78,9 +78,9 @@
 | [Simulation](Topics/simulation/) | 7 |
 | [Sorting](Topics/sorting/) | 12 |
 | [Stack](Topics/stack/) | 4 |
-| [String](Topics/string/) | 15 |
+| [String](Topics/string/) | 16 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 20 |
+| [Two Pointers](Topics/two-pointers/) | 21 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
